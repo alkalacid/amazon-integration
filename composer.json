@@ -1,0 +1,14 @@
+{
+    "name": "dberezina-project/amazon-integration",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "ext-curl": "*",
+        "ext-simplexml": "*",
+        "ext-libxml": "*"
+    }
+}

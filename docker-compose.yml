@@ -1,0 +1,15 @@
+version: '3'
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./:/app
+    networks:
+      - backend
+    command: tail -f /dev/null
+
+networks:
+  backend:
+    driver: bridge
